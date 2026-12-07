@@ -3,7 +3,7 @@ from flask import Flask, request
 app = Flask(__name__)
 app.json.ensure_ascii = False  # mantém acentos legíveis no JSON
 
-# Armazenamento em memória: os dados são perdidos ao reiniciar o servidor.
+# armazenamento em memória.
 chamados = []
 proximo_id = 1
 
